@@ -1,0 +1,22 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {runInNewContext} from 'node:vm';
+import {createHash} from 'node:crypto';
+const root='.release-8842/pages';
+const spec=JSON.parse(readFileSync(root+'/index.html','utf8').match(/globalThis.noelModelSpec=(\{[^<]+\})<\/script>/)[1]);
+const script=readFileSync(root+'/room-transport.js','utf8');
+let active=0,max=0,count=0;
+const env={AbortSignal,AbortController,Blob,Response,DecompressionStream,performance,setTimeout,noelModelSpec:spec,document:{getElementById:()=>null},console,fetch:async (u)=>{
+  active++; max=Math.max(active,max); count++;
+  await new Promise(r=>setTimeout(r,20));
+  active--;return new Response(readFileSync(root+'/'+u));
+}};
+runInNewContext(script,env);
+const result=Buffer.from(await env.noelRoomModel);
+const original=readFileSync(root+'/assets/room-v32-lite-tuned.glb');
+assert.equal(result.length,original.length);
+assert.equal(createHash('sha256').update(result).digest('hex'),createHash('sha256').update(original).digest('hex'));
+assert.equal(count,spec.sizes.length);
+assert.equal(max,6);
+assert.equal(env.noelModelTiming.bytes,spec.sizes.reduce((a,b)=>a+b,0));
+console.log('PASS actual browser loader: byte-identical reconstruction, six parallel requests.',env.noelModelTiming);

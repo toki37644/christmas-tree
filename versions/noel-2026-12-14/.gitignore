@@ -1,0 +1,12 @@
+dist/
+.preview.local/
+.release-*/
+.netlify/
+.wrangler/
+review/
+node_modules/
+.env*
+*.sqlite*
+*.log
+public/assets/zpix.ttf
+public/assets/unifont*.otf

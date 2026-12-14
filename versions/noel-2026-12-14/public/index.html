@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <title>窗里的圣诞树</title>
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="在雪夜小屋里看树、听唱片。写张贺卡挂上枝头，邀请朋友一起过圣诞。">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./scene.css">
+  <link rel="stylesheet" href="./features.css">
+  <link rel="stylesheet" href="./room-ascii.css">
+  <script type="importmap">
+    {"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/addons/"}}
+  </script>
+</head>
+<body>
+  <main id="room" aria-label="圣诞房间" tabindex="-1" inert>
+    <div id="view"></div>
+    <nav id="keyboard-views" aria-label="用键盘查看房间物件"></nav>
+    <button id="overview" type="button" hidden>‹　回到全景</button>
+  </main>
+  <p id="hint" role="status" hidden></p>
+  <section id="arrival" aria-label="正在进入小屋">
+    <div class="mast">NOËL <span>我的圣诞树</span></div>
+    <canvas class='mail' aria-hidden='true'></canvas>
+    <div class="load-copy"><span id="phase">01 / 04</span><h1>Loading<span>...</span></h1>
+      <p id="load-message" role="status">正在读取小屋</p>
+      <button hidden type="button">重新加载</button>
+    </div>
+    <div class="steps" aria-hidden="true"><span>ROOM</span><span>LIGHTS</span><span>ACCESS</span><span>CARDS</span></div>
+  </section>
+  <p id="status" role="status" hidden></p>
+  <p id="announcement" class="sr-only" aria-live="polite"></p>
+  <script src="./arrival.js"></script>
+</body>
+</html>
+
+
+
