@@ -1,17 +1,28 @@
 # 给你一棵圣诞树
 
-一个无构建步骤的 Three.js 圣诞房间原型。仓库只包含目前已经实现的功能。
+[进入月光雪夜小屋](https://christmas-room-noel-8842-backup.netlify.app/)
 
-- `/`：可拖动视角的 3D 客厅。点击或拖动托盘上的挂饰可挂到树上并依次点亮树灯。
-- `/frost/`：从窗外擦开霜面；擦开足够面积后，先松手并停 750 毫秒，镜头才进入房间。继续擦会重新等待。
-- `tests/frost-timing.cjs`：擦拭期间不进屋、松手延时、再次擦拭、手势取消与跳过入口的回归测试。
+拖动画面环顾房间，点击书桌走到窗前，左右移动观察覆雪树枝、远处木屋和月亮。点击信封可以写卡，再选一根树枝挂上祝福。
 
+## 当前版本 · 2026 年 12 月 15 日
 
+- [小屋源码](noel/public) 包含 Three.js 场景、镜头、灯光和贺卡交互。
+- [月光雪景](noel/public/snow-street-depth.js) 使用环绕式远景、立体近树和起伏雪地。近树与积雪共用一次绘制。
+- [房间服务](noel/worker) 与 [数据库结构](noel/drizzle) 处理邀请和贺卡。
+- [测试](noel/tests) 覆盖本地贺卡流程及带授权雪景的浏览器验收。
 
-## 运行测试
+## 本机运行
 
-```sh
-node tests/frost-timing.cjs
-```
+使用 Node.js 24，在仓库根目录执行以下命令。无需安装依赖。
 
-Three.js r180 随源码提供，第三方许可证见 `dist/vendor/THREE-LICENSE.txt`。当前不包含多人房间、祝福卡、交换礼物、音乐切换或导出功能。
+    cd noel
+    npm test
+    npm start
+
+打开 http://127.0.0.1:8842/?style=b&nobackdrop=1 使用内置三维街景。公开源码不附带线上专用雪景照片、音乐文件或用户数据。预览服务器在本机创建独立的 SQLite 数据库。
+
+## 历史资料
+
+[早期原型](dist) 保留了擦窗和托盘挂饰实验。其[计时测试](tests/frost-timing.cjs) 仅适用于原型。设计方案和阶段成果收在[项目交接目录](project-handoff)。当前版本从室内开始。
+
+Three.js 许可见 [LICENSE](noel/public/vendor/LICENSE)。

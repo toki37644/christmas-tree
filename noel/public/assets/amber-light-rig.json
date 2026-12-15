@@ -1,0 +1,343 @@
+[
+  {
+    "name": "Soft amber room key",
+    "kind": "AREA",
+    "position": [
+      0.23,
+      3.07,
+      0.38
+    ],
+    "direction": [
+      0.08086,
+      -0.95622,
+      -0.28124
+    ],
+    "powers": [
+      23.0,
+      19.0,
+      18.0,
+      20.0,
+      18.0,
+      18.0
+    ],
+    "temperature": 2950.0,
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 3.049999952316284,
+    "angle": null,
+    "blend": null
+  },
+  {
+    "name": "Quiet plaster bounce",
+    "kind": "AREA",
+    "position": [
+      -0.1,
+      2.58,
+      0.23
+    ],
+    "direction": [
+      0.0,
+      1.0,
+      -0.0
+    ],
+    "powers": [
+      15.0,
+      14.0,
+      14.0,
+      15.0,
+      14.0,
+      15.0
+    ],
+    "temperature": 3350.0,
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 3.0,
+    "angle": null,
+    "blend": null
+  },
+  {
+    "name": "Clay studio | soft front",
+    "kind": "AREA",
+    "position": [
+      0.55,
+      0.91,
+      1.38
+    ],
+    "direction": [
+      0.61461,
+      -0.21113,
+      -0.76005
+    ],
+    "powers": [
+      5.0,
+      4.0,
+      4.0,
+      5.0,
+      6.0,
+      6.0
+    ],
+    "temperature": 3150.0,
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 1.3600000143051147,
+    "angle": null,
+    "blend": null
+  },
+  {
+    "name": "Clay studio | side",
+    "kind": "AREA",
+    "position": [
+      0.85,
+      1.72,
+      -0.03
+    ],
+    "direction": [
+      0.50397,
+      -0.69513,
+      -0.51266
+    ],
+    "powers": [
+      1.5,
+      1.0,
+      1.0,
+      1.0,
+      1.6,
+      6.0
+    ],
+    "temperature": 3200.0,
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 0.8399999737739563,
+    "angle": null,
+    "blend": null
+  },
+  {
+    "name": "Clay studio | key",
+    "kind": "AREA",
+    "position": [
+      -0.6,
+      1.97,
+      -0.02
+    ],
+    "direction": [
+      -0.59053,
+      -0.51103,
+      -0.6246
+    ],
+    "powers": [
+      1.4,
+      1.0,
+      5.0,
+      2.8,
+      1.0,
+      1.0
+    ],
+    "temperature": 3100.0,
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 0.7799999713897705,
+    "angle": null,
+    "blend": null
+  },
+  {
+    "name": "V12 | soft window bounce left",
+    "kind": "AREA",
+    "position": [
+      0.68,
+      1.86,
+      -2.06
+    ],
+    "direction": [
+      0.40336,
+      -0.306,
+      0.86236
+    ],
+    "powers": [
+      13.32,
+      13.32,
+      13.32,
+      13.32,
+      13.32,
+      13.32
+    ],
+    "temperature": 4350.0,
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 1.4600000381469727,
+    "angle": null,
+    "blend": null
+  },
+  {
+    "name": "V12 | soft window bounce right",
+    "kind": "AREA",
+    "position": [
+      -0.76,
+      1.86,
+      -2.06
+    ],
+    "direction": [
+      -0.51706,
+      -0.25436,
+      0.81728
+    ],
+    "powers": [
+      10.36,
+      10.36,
+      10.36,
+      10.36,
+      10.36,
+      10.36
+    ],
+    "temperature": 4350.0,
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 1.4600000381469727,
+    "angle": null,
+    "blend": null
+  },
+  {
+    "name": "Next | desk downward warm",
+    "kind": "SPOT",
+    "position": [
+      0.585,
+      0.985,
+      -1.899
+    ],
+    "direction": [
+      -0.55031,
+      -0.83495,
+      -0.00379
+    ],
+    "powers": [
+      4.6,
+      6.0,
+      4.0,
+      4.6,
+      4.0,
+      4.0
+    ],
+    "temperature": 3250.0,
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": null,
+    "angle": 1.186823844909668,
+    "blend": 0.9200000166893005
+  },
+  {
+    "name": "Next | record narrow soft",
+    "kind": "SPOT",
+    "position": [
+      1.37,
+      1.22,
+      -1.495
+    ],
+    "direction": [
+      0.0,
+      -1.0,
+      -0.0
+    ],
+    "powers": [
+      24.0,
+      19.0,
+      19.0,
+      21.0,
+      34.0,
+      17.0
+    ],
+    "temperature": 3550.0,
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": null,
+    "angle": 1.2566370964050293,
+    "blend": 1.0
+  },
+  {
+    "name": "Tree | ribbon and rug bounce",
+    "kind": "AREA",
+    "position": [
+      -0.81,
+      0.73,
+      -1.24
+    ],
+    "direction": [
+      0.42854,
+      -0.903,
+      -0.03061
+    ],
+    "powers": [
+      5.0,
+      4.0,
+      4.0,
+      7.0,
+      4.0,
+      4.0
+    ],
+    "temperature": 2900.0,
+    "color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "size": 0.550000011920929,
+    "angle": null,
+    "blend": null
+  },
+  {
+    "name": "Live hearth | moving reflected warmth",
+    "kind": "POINT",
+    "position": [
+      -2.22,
+      0.27,
+      -0.866
+    ],
+    "direction": [
+      0.0,
+      -1.0,
+      -0.0
+    ],
+    "powers": [
+      6.4037,
+      8.7008,
+      10.6933,
+      7.7885,
+      7.7885,
+      7.7885
+    ],
+    "temperature": null,
+    "color": [
+      1.0,
+      0.3199999928474426,
+      0.0820000022649765
+    ],
+    "size": null,
+    "angle": null,
+    "blend": null
+  }
+]
