@@ -1,6 +1,6 @@
 # 给你一棵圣诞树
 
-[进入月光雪夜小屋](https://christmas-room-noel-8842-backup.netlify.app/)
+[进入月光雪夜小屋](https://warm-night.christmas-room-noel-8842.pages.dev/?style=b)
 
 拖动画面环顾房间，点击书桌走到窗前，左右移动观察覆雪树枝、远处木屋和月亮。点击信封可以写卡，再选一根树枝挂上祝福。
 
