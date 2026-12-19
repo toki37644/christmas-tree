@@ -1,0 +1,642 @@
+{
+  "deployment": "330184c6",
+  "live": "https://noel-winter-memories.pages.dev/?style=b",
+  "files": [
+    {
+      "path": "_headers",
+      "bytes": 376,
+      "sha256": "816b8b7ee16b088f56ff296c0085e677bbc4227dbbb5bc03b831e34ed43613b4",
+      "external": false
+    },
+    {
+      "path": "_routes.json",
+      "bytes": 73,
+      "sha256": "8745ff6da4e8466da765949a6af32aa044d73046f0257d49c0125148fb972ecb",
+      "external": false
+    },
+    {
+      "path": "_worker.js",
+      "bytes": 21934,
+      "sha256": "3fc99260d49b9af4b454d5109b45a9ba5997546f292fb43d9d7a261f84f7259d",
+      "external": false
+    },
+    {
+      "path": "api.js",
+      "bytes": 3839,
+      "sha256": "9deac28be46e093acee01c9edceb46ea9bbf2298b5b11025ce73b8e32923847c",
+      "external": false
+    },
+    {
+      "path": "arrival.js",
+      "bytes": 7572,
+      "sha256": "fa94cb73df5a790797c890376bc268df033d39f3532be29b5796138ae814d164",
+      "external": false
+    },
+    {
+      "path": "assets/amber-light-rig.json",
+      "bytes": 5227,
+      "sha256": "4fb86a67f779e1a30b2adaeccf012ceca27280835f5ce51ec90ce9f1fbf78ba5",
+      "external": false
+    },
+    {
+      "path": "assets/room-8c26cc91ddd6-gz/00.bin",
+      "bytes": 747520,
+      "sha256": "1efaa6a5f1f12946942f66049071d6357ac13bab7fcab41f648fad7d98e58ca0",
+      "external": false
+    },
+    {
+      "path": "assets/room-8c26cc91ddd6-gz/01.bin",
+      "bytes": 747520,
+      "sha256": "af4330b0f3b91b7b6638775e8695888f9e62ffd4d25a7ff70d96223bed2a688a",
+      "external": false
+    },
+    {
+      "path": "assets/room-8c26cc91ddd6-gz/02.bin",
+      "bytes": 747520,
+      "sha256": "bba4c49fdd51bbb22963b2c1ce3972bd590cadb8d19a632a16db0c21be4a06de",
+      "external": false
+    },
+    {
+      "path": "assets/room-8c26cc91ddd6-gz/03.bin",
+      "bytes": 747520,
+      "sha256": "530b194e18e8d6e7c189f82fb00081f1152666d492ff9889f730099e664dd95e",
+      "external": false
+    },
+    {
+      "path": "assets/room-8c26cc91ddd6-gz/04.bin",
+      "bytes": 747520,
+      "sha256": "7e6428a378bb406c79975eb923be26420369dd60306a8ce5936d19a69cd5ea10",
+      "external": false
+    },
+    {
+      "path": "assets/room-8c26cc91ddd6-gz/05.bin",
+      "bytes": 747520,
+      "sha256": "da47a67174d4497a8d434f51970d6955450e649a5bd754d65cb61f73dfc9c924",
+      "external": false
+    },
+    {
+      "path": "assets/room-8c26cc91ddd6-gz/06.bin",
+      "bytes": 747520,
+      "sha256": "4603897d5d435353c8c080d2a8f73f3501b3a8ace40dedb5ef91a91787c5782b",
+      "external": false
+    },
+    {
+      "path": "assets/room-8c26cc91ddd6-gz/07.bin",
+      "bytes": 99966,
+      "sha256": "72ea50edb44f2925dc5e8542af89d5aafac81cc08f08cc11b41d91c9cd25c2e0",
+      "external": false
+    },
+    {
+      "path": "assets/room-v32-lite-tuned.glb",
+      "bytes": 6435756,
+      "sha256": "8c26cc91ddd6060be2bc267526e2b016c3a00d0b93e53cb68d2e56d2065a6a9f",
+      "external": false
+    },
+    {
+      "path": "assets/unifont-18.0.02.otf",
+      "bytes": 5320384,
+      "sha256": "0ff8da810d395c4211187c4a2dcb5e0daf93a97e175ffc68f1a96d99d622a8e7",
+      "external": false
+    },
+    {
+      "path": "assets/web-contract-v32.json",
+      "bytes": 11068,
+      "sha256": "3c94102044a22e44ab22944c1e560a7da45d4d59004d821a9740563c9bcc2be7",
+      "external": false
+    },
+    {
+      "path": "assets/winter-street-9b456ea7.glb",
+      "bytes": 593412,
+      "sha256": "9b456ea706018f66771c727f6d6ed5607ee2f038f6bfd17bcad5f9e7810484c0",
+      "external": true
+    },
+    {
+      "path": "assets/zpix-full-b4d4f07c6b.woff2",
+      "bytes": 866652,
+      "sha256": "b4d4f07c6b65fc0a2a612cc330cafc514379c1ba13fa13e32524fa3a485e42af",
+      "external": false
+    },
+    {
+      "path": "assets/zpix-ui-f1e455efa0.woff2",
+      "bytes": 21268,
+      "sha256": "f1e455efa093bb2b49b122e1807559ff6a9739d476a90f3dae5e6bf17fb05f35",
+      "external": false
+    },
+    {
+      "path": "assets/zpix.ttf",
+      "bytes": 4681088,
+      "sha256": "a67917d94bb597acbdf3bfe1cf97047cc3e1cdd3839d21da188e35cc0737e828",
+      "external": false
+    },
+    {
+      "path": "branch-anchors.js",
+      "bytes": 2513,
+      "sha256": "c4e5d909a2adacfd755b1ea84c82e7b86aa73a82dfb1533d5c2a79850a853b2a",
+      "external": false
+    },
+    {
+      "path": "card-anchors-v32.js",
+      "bytes": 1712,
+      "sha256": "61246f434911750545e80623fed3bf7a0127538529b8fbaccd19658e550925e7",
+      "external": false
+    },
+    {
+      "path": "cards.js",
+      "bytes": 11266,
+      "sha256": "87cade5a5aa4dbc499163704e412abbbb1600026ba13f38e5537984788aed906",
+      "external": false
+    },
+    {
+      "path": "features.css",
+      "bytes": 8007,
+      "sha256": "1f501d3c7cb48e6aa75f2c3a1c0eba0d090652fb7cfb5aac8ec687a05f3f1461",
+      "external": false
+    },
+    {
+      "path": "features.js",
+      "bytes": 16441,
+      "sha256": "7759609ed6d08ea7ccd3eb9fd6734526980ffc3391cec780dd68986a00b34f3f",
+      "external": false
+    },
+    {
+      "path": "fullscreen-ui.js",
+      "bytes": 649,
+      "sha256": "e8475bb2cf1cc2179001da0a815fb5cea53b803a9084ac04b00217b86ee49c96",
+      "external": false
+    },
+    {
+      "path": "gift-inspector.js",
+      "bytes": 4279,
+      "sha256": "f0a9f5843b37ad865089adf3f1ab696752892afc2fc1cfb3706560c26044ff8f",
+      "external": false
+    },
+    {
+      "path": "gift-layout.js",
+      "bytes": 5516,
+      "sha256": "3bf0a82fa554201de21f6a7c57ac68bab74003b32793aaa5cf557c59951b989f",
+      "external": false
+    },
+    {
+      "path": "gift-model.js",
+      "bytes": 8328,
+      "sha256": "3e0193c394a630cab5773510eb420cabf1f8a5b3741a17cbb0eadc47ff3bc5cc",
+      "external": false
+    },
+    {
+      "path": "gifts.js",
+      "bytes": 11143,
+      "sha256": "05347f11d8e718e81e443f2ff2a577109e4d85334e1dab20ca62cd0254201d57",
+      "external": false
+    },
+    {
+      "path": "handwriting/ARPHICPL.TXT",
+      "bytes": 6900,
+      "sha256": "5590533436c70f10f2f524ee61456238c290175c6662fbe1c700b5f038a6d328",
+      "external": false
+    },
+    {
+      "path": "handwriting/desk-card.js",
+      "bytes": 3061,
+      "sha256": "369b1915d5f6ad4186847e95331c2630550f24fece3a2058fd8f11e24785c599",
+      "external": false
+    },
+    {
+      "path": "handwriting/editor.css",
+      "bytes": 3063,
+      "sha256": "1584b19aee2c173b936c1ff649c6d2a3527218d02230723147aaefbf7c64a9d9",
+      "external": false
+    },
+    {
+      "path": "handwriting/editor.js",
+      "bytes": 15511,
+      "sha256": "c1096819eac246f2685f7c5e5052bb8e172915688f019eaa31014aaffcaa9be7",
+      "external": false
+    },
+    {
+      "path": "handwriting/inspect.js",
+      "bytes": 4662,
+      "sha256": "944302be1692f4725b5289da368d9f968b5b27fc03877ef491f037e5d9597958",
+      "external": false
+    },
+    {
+      "path": "handwriting/medians.json.gz",
+      "bytes": 2392145,
+      "sha256": "ee2abe058a4b41b4a968574fc677281c0fc8048927c8e510aa63f6663917f57e",
+      "external": false
+    },
+    {
+      "path": "hanging-props.js",
+      "bytes": 3147,
+      "sha256": "40969f7af9e1879064f2e838fc646573d305e7951d5c5944541c99acdbff096d",
+      "external": false
+    },
+    {
+      "path": "hanging-system.js",
+      "bytes": 8587,
+      "sha256": "2ccc117adbd3ce191e0c1eb58135c4fbc798898cbe32caa1ddda83057e001fd5",
+      "external": false
+    },
+    {
+      "path": "hi-fi.js",
+      "bytes": 5779,
+      "sha256": "809fd83bc8533b2ad737d081638faee395ccf1fea80cd6ba4a9c6787712bc004",
+      "external": false
+    },
+    {
+      "path": "index.html",
+      "bytes": 3394,
+      "sha256": "27f0c66b3643a67856dee76cf624f550e41a53faf71a81a2e9a78a3ea31d4cf0",
+      "external": false
+    },
+    {
+      "path": "integrated-room.js",
+      "bytes": 9734,
+      "sha256": "1e1dc771c2e1e38c9501e465938970e60312058ae3f21ff1d1f8d82cb08c4ee7",
+      "external": false
+    },
+    {
+      "path": "light-moods.css",
+      "bytes": 3209,
+      "sha256": "f52be816420780e85169333d91e5f6e891db59045ffec375794f9e1a51c79ea4",
+      "external": false
+    },
+    {
+      "path": "light-moods.js",
+      "bytes": 7400,
+      "sha256": "5258e1963f04d0a7310fdd836297e1eae2190b6494f3f89171ac4adb72e925ae",
+      "external": false
+    },
+    {
+      "path": "live-render.js",
+      "bytes": 24578,
+      "sha256": "055d3e61b07de4948a067b3d83930699fc682a5745d8b455546830409f134a2d",
+      "external": false
+    },
+    {
+      "path": "media.js",
+      "bytes": 2561,
+      "sha256": "a78a1175617e4cc6954525aa69d50219fa5d2e6ea09585a20e021dbcf0396b67",
+      "external": false
+    },
+    {
+      "path": "mobile-detail.js",
+      "bytes": 2630,
+      "sha256": "7c7ad5367d7cea48ca5f805143fe089d75b143e0ebb8f0f33a42a209f3497725",
+      "external": false
+    },
+    {
+      "path": "mounted-tree/gala.js",
+      "bytes": 17141,
+      "sha256": "4cfd61357b48451d3221507542034397dad47aeddfefbdf8b4a4b7ae988fdf92",
+      "external": false
+    },
+    {
+      "path": "mounted-tree/model.js",
+      "bytes": 8698,
+      "sha256": "5206c41d9088af70d226aed549db7bccc30395a2170a8b41c2d4b3b7ba40ddd2",
+      "external": false
+    },
+    {
+      "path": "mounted-tree/room-tree.js",
+      "bytes": 3717,
+      "sha256": "75a004b08d98801184087f43f80d777c9b01e463ddd1080cc595975dfa010786",
+      "external": false
+    },
+    {
+      "path": "mounted-tree/trim.js",
+      "bytes": 10539,
+      "sha256": "cbe094c6ae384cabd766e9d86025c86650c497410a0d1bc29e85deb504985946",
+      "external": false
+    },
+    {
+      "path": "music-controls.js",
+      "bytes": 5558,
+      "sha256": "6e82553afa882d4c26da1e9fcbedb16de6b9833071bb4c591fc139ef5b5b8003",
+      "external": false
+    },
+    {
+      "path": "music/christmas/1.mp3",
+      "bytes": 3147276,
+      "sha256": "f89c5ee10552b671061ee78fe7460fdfb4e9f9c7ef28931d1e6be2845d81df14",
+      "external": true
+    },
+    {
+      "path": "music/christmas/10.mp3",
+      "bytes": 5004896,
+      "sha256": "5e0cca2a85573abdee6cca7ab8e21422ff6ce3d4b1d614702d4249fcbb2dd4c6",
+      "external": true
+    },
+    {
+      "path": "music/christmas/12.mp3",
+      "bytes": 3725314,
+      "sha256": "866786e48d20d8d1e70ed7fb019275122438bc1c69cc5087e2eb1b648d0ab29c",
+      "external": true
+    },
+    {
+      "path": "music/christmas/13.mp3",
+      "bytes": 4554754,
+      "sha256": "4a5c19b5335d59860fac6294468129470500930520960f8ff817c6c8af472bd9",
+      "external": true
+    },
+    {
+      "path": "music/christmas/2.mp3",
+      "bytes": 3583626,
+      "sha256": "e3e4d2a546374b027a5344fd3edc99f56b4f383f1292776df8a41c2e93a5ca66",
+      "external": true
+    },
+    {
+      "path": "music/christmas/3.mp3",
+      "bytes": 4136586,
+      "sha256": "938bab4c3056e9c3ea293d6bd190ecfec160f4d0c0848bfdd0a6275e376a1252",
+      "external": true
+    },
+    {
+      "path": "music/christmas/4.mp3",
+      "bytes": 6049376,
+      "sha256": "cb1a6bc4bcff46728dedaee8a4021ca04e17c04df16de0f546ecd124f9d6ecc2",
+      "external": true
+    },
+    {
+      "path": "music/christmas/6.mp3",
+      "bytes": 3302757,
+      "sha256": "733c045674ec3f77780553b1ed18a3e0f5fa5fe8ed3109c5de9f3e2f0cadb616",
+      "external": true
+    },
+    {
+      "path": "music/christmas/7.mp3",
+      "bytes": 3781738,
+      "sha256": "e5790182c536f349988046347efce4b0486bd7424c34bd7b8a620eac9a6b05d4",
+      "external": true
+    },
+    {
+      "path": "music/christmas/9.mp3",
+      "bytes": 1891518,
+      "sha256": "12ea10ff7c573675df1d1df512a5551f13a9ad17d15030316cf89df17c60c89d",
+      "external": true
+    },
+    {
+      "path": "music/covers/0008DcLs13p8xw.jpg",
+      "bytes": 104943,
+      "sha256": "f48b5a2dff8b60e4b8d9079ec2ec9865f4d2296fc6ad8410582584741e6f8fb7",
+      "external": true
+    },
+    {
+      "path": "music/covers/000Jod2l0eM3VT.jpg",
+      "bytes": 59189,
+      "sha256": "ee1b363849bd3f746a8232112a64d11b083ca38e894987f69cf5f48e1cb8ac0a",
+      "external": true
+    },
+    {
+      "path": "music/covers/000X5yWF0rjWoL.jpg",
+      "bytes": 44635,
+      "sha256": "5e30d7313492be1d3d5a25455fdbfd1790e8e0c32e057f8ed2b2e22bbda23f9f",
+      "external": true
+    },
+    {
+      "path": "music/covers/000aSlCI0nieAc.jpg",
+      "bytes": 55160,
+      "sha256": "e52300d496d1febd34851fa6c7db9cf7d531c40330c315aeb7de202cc0603b8d",
+      "external": true
+    },
+    {
+      "path": "music/covers/000uTigz3rphak.jpg",
+      "bytes": 81486,
+      "sha256": "bb75c94579066944d403ff3470aaf876b7382219e38ca333108473cdc7f39724",
+      "external": true
+    },
+    {
+      "path": "music/covers/001AGGUB1XseQx.jpg",
+      "bytes": 15694,
+      "sha256": "93b7353f84bf825b51c5e97ac6726f12eebf1de92991b220e89e01ed44ec837e",
+      "external": true
+    },
+    {
+      "path": "music/covers/002YKw530rkABW.jpg",
+      "bytes": 53807,
+      "sha256": "e2af2446521b4526aa9aa4967563dab80e25c8d2af8ac2c38488c432c80c3e02",
+      "external": true
+    },
+    {
+      "path": "music/covers/002eqtU52k4pOF.jpg",
+      "bytes": 108500,
+      "sha256": "562bf0b9feec8c460777fe5f793243fc694d722d33c7c020f2716213130aacb3",
+      "external": true
+    },
+    {
+      "path": "music/covers/0033aJ1m1CGLpU.jpg",
+      "bytes": 91022,
+      "sha256": "92ad8c252c005ce6411d04e0a64bfb052336d81614b397dcfc5df27183d99dcc",
+      "external": true
+    },
+    {
+      "path": "music/covers/003wRDGl2fmAZU.jpg",
+      "bytes": 59354,
+      "sha256": "1ae1b11d729bd351bcc3190b92531123686fb642c2b15c232e463622abc41152",
+      "external": true
+    },
+    {
+      "path": "music/snow-on-eaves.wav",
+      "bytes": 920392,
+      "sha256": "8c9437182e51b102f132d66e86d9aeb2fa16219b421bf1f2600eeb2b5f4d3914",
+      "external": false
+    },
+    {
+      "path": "noel.js",
+      "bytes": 18157,
+      "sha256": "659a60d365a9f7cd1e46d695658b2343d010292f0cbba342d86f457e2420a35c",
+      "external": false
+    },
+    {
+      "path": "optics.js",
+      "bytes": 11887,
+      "sha256": "89b5f95419d0a961cc1356387d47370b2b15a5a642bb3090654475a6a9d5dc56",
+      "external": false
+    },
+    {
+      "path": "outdoor-night.js",
+      "bytes": 4743,
+      "sha256": "428aeae873c4edd0e76ba1847c3ce7d77b7847853010921b7afd3330a19c7697",
+      "external": false
+    },
+    {
+      "path": "pixel-postcard.js",
+      "bytes": 16639,
+      "sha256": "fea24e73094321950b1fb41720f774da53f5f26c08aa09027fd8f4fdb4e8a110",
+      "external": false
+    },
+    {
+      "path": "portrait-cameras.js",
+      "bytes": 2367,
+      "sha256": "85cf904adcb294ba49dc1fa7227673793d57394e692c378402102e089e6c1bda",
+      "external": false
+    },
+    {
+      "path": "record-catalog.js",
+      "bytes": 1536,
+      "sha256": "32f41ba3bda07bdabeed731eb28d3c6e6f414c0e36ad5dcb35feee6ed9cb477d",
+      "external": false
+    },
+    {
+      "path": "record-interaction.css",
+      "bytes": 2897,
+      "sha256": "b01186828406728c598f667a25053b8aecd76106a1b99017757386e9a40e10fc",
+      "external": false
+    },
+    {
+      "path": "record-interaction.js",
+      "bytes": 13489,
+      "sha256": "411635e54bcdc225338efd0b4a762793fbab697fe4676b4b9003b7b436260c4b",
+      "external": false
+    },
+    {
+      "path": "record-wheel.js",
+      "bytes": 5369,
+      "sha256": "4fb1e16649af08ce8268edddd6f96e0665784441e999f76efe42529e83cd7b75",
+      "external": false
+    },
+    {
+      "path": "room-ascii.css",
+      "bytes": 38137,
+      "sha256": "6034a3e18e9099e81ea09dde0caed763bc19b54bd0f0081209e3d3c6f75da0a0",
+      "external": false
+    },
+    {
+      "path": "room-editor.js",
+      "bytes": 6887,
+      "sha256": "a871bf963d725152dd055d7b2029752a0d3aa8e44c4baaf3bc496ce06fc16f4f",
+      "external": false
+    },
+    {
+      "path": "room-music.js",
+      "bytes": 3288,
+      "sha256": "f697dcab4f817a6d6c15252a1bc483faa6562b99810634ee3990aea97a4f981b",
+      "external": false
+    },
+    {
+      "path": "room-transport.js",
+      "bytes": 4679,
+      "sha256": "b285d364daac3f12e8f0011e7cf44996bafb7bc3d56d71973fcb0e8957196a3a",
+      "external": false
+    },
+    {
+      "path": "room-views.js",
+      "bytes": 5962,
+      "sha256": "a6693227e0b93978e449153fc3d837e21c2e72e3d9146266771b347075303d90",
+      "external": false
+    },
+    {
+      "path": "saved-card-meshes-v32.js",
+      "bytes": 3184,
+      "sha256": "e7433b7ad2d4bbfdc936ea799b7a97baac257f9096d672b38bda592a0e12afbc",
+      "external": false
+    },
+    {
+      "path": "scene.css",
+      "bytes": 3098,
+      "sha256": "25d325c9e98c63908947b56061eacc5dff31715614cc95231c71e7530277b86e",
+      "external": false
+    },
+    {
+      "path": "scene.js",
+      "bytes": 47238,
+      "sha256": "a08c2843b7f096b62b78db8db2d8cfea7e61983ddafdad6c6963379a12d27c98",
+      "external": false
+    },
+    {
+      "path": "snow-photo.js",
+      "bytes": 4170,
+      "sha256": "b4be31b38163963588e3922c880005ea3881d5112e98a348c74976d2493ebd88",
+      "external": false
+    },
+    {
+      "path": "snow-street-depth.js",
+      "bytes": 7765,
+      "sha256": "8eaaae9438b37b9093c717185d931194d6c4e69f4d15e2f749d38c282f1d54e1",
+      "external": false
+    },
+    {
+      "path": "tape-tv.js",
+      "bytes": 17865,
+      "sha256": "36855c99a63aeb44e2965c7ad7937a07e54b47b6836936b25c3b7ed0c3eca3fa",
+      "external": false
+    },
+    {
+      "path": "tree.js",
+      "bytes": 1572,
+      "sha256": "7683a12de370877d5ded2d49ea6375c3a188ed49702f4eecd1d9cbbd11e5495e",
+      "external": false
+    },
+    {
+      "path": "tv-album.js",
+      "bytes": 7820,
+      "sha256": "422a612ecf02cbdc92e57a063e5663d0352a3c29f937ccf1b02e5ced59781494",
+      "external": false
+    },
+    {
+      "path": "v32-practical-effects.js",
+      "bytes": 5361,
+      "sha256": "0d99dd75df260115b6f9652ddc8d547d9ee25f27bf986a5a16ebc902a96311f5",
+      "external": false
+    },
+    {
+      "path": "vendor/LICENSE",
+      "bytes": 1081,
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+      "external": false
+    },
+    {
+      "path": "vendor/addons/loaders/DRACOLoader.js",
+      "bytes": 16781,
+      "sha256": "7a4a51c694a6c9f983be452cc82b365e69ce08424654e3f245b4115e6efef258",
+      "external": false
+    },
+    {
+      "path": "vendor/addons/loaders/GLTFLoader.js",
+      "bytes": 114739,
+      "sha256": "67ac5551fdafa6e349bd80c8f8e5e39c136d6b2fb1ad647db9abb21dc86f9e4a",
+      "external": false
+    },
+    {
+      "path": "vendor/addons/utils/BufferGeometryUtils.js",
+      "bytes": 35539,
+      "sha256": "fda7e946b8e0b5ab39b779206589e7a1079a22eb24efb89d7223e03fdfb1f751",
+      "external": false
+    },
+    {
+      "path": "vendor/draco/LICENSE-Apache-2.0.txt",
+      "bytes": 11558,
+      "sha256": "1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6",
+      "external": false
+    },
+    {
+      "path": "vendor/draco/draco_decoder.wasm",
+      "bytes": 192420,
+      "sha256": "a680d927bed9cb864ddbd63521868891af2bfbe755092761b4837487618df8ac",
+      "external": false
+    },
+    {
+      "path": "vendor/draco/draco_wasm_wrapper.js",
+      "bytes": 58456,
+      "sha256": "8bb2952d2ba7d67e1414f8df819410cb0434a666be53f671fff75f68843d76f6",
+      "external": false
+    },
+    {
+      "path": "vendor/three.core.min.js",
+      "bytes": 381124,
+      "sha256": "61ba0df005b05991361d040d8ff670e1aadfd0ce7aeebd1fdb0725957a8957de",
+      "external": false
+    },
+    {
+      "path": "vendor/three.module.min.js",
+      "bytes": 338908,
+      "sha256": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6",
+      "external": false
+    },
+    {
+      "path": "wool.js",
+      "bytes": 7483,
+      "sha256": "3abe01b5842da1b1024331c2ff4c06a6047df5ef47dec1251e994ee3961142b5",
+      "external": false
+    }
+  ]
+}

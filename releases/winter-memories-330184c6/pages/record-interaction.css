@@ -1,0 +1,50 @@
+/* Keep the turntable visible behind the sleeves. */
+#room:has(.physical-record:not([hidden])) #view{
+  filter:blur(clamp(3px,.55vmin,6px));transform:scale(1.025)
+}
+body:has(.physical-record:not([hidden])) #room-player{visibility:hidden}
+html body #room #feature-panel.physical-record[data-page=record]:not([hidden]){
+  position:fixed;inset:0;transform:none;width:100%;height:100%;max-height:none;
+  padding:0;margin:0;overflow:hidden;pointer-events:none;user-select:none;
+  border:0;outline:0;border-radius:0;box-shadow:none;text-align:center;
+  color:#fff7e8;text-shadow:0 1px 6px #210f05;
+  background:linear-gradient(transparent 35%,#2b100715 53%,#210e0666 77%,#160904b8);
+  display:flex;flex-direction:column;align-items:center;justify-content:flex-end;
+  padding-bottom:max(4dvh,env(safe-area-inset-bottom));box-sizing:border-box
+}
+#room #feature-panel.physical-record .fold{
+  position:absolute;top:calc(max(10px,env(safe-area-inset-top)) + 52px);right:16px;
+  width:44px;height:44px;margin:0;pointer-events:auto;z-index:3;color:white;
+  border:0;text-shadow:0 1px 5px #251307
+}
+.physical-record .wheel{
+  position:relative;touch-action:none;cursor:grab;pointer-events:auto;flex:none;
+  height:min(33dvh,52vw,355px);width:100%;outline-offset:-3px
+}
+.physical-record .wheel:active{cursor:grabbing}
+.physical-record .wheel:focus-visible{outline:1px solid #ffebbf88}
+.physical-record .wheel img{
+  position:absolute;top:47%;left:50%;height:77%;aspect-ratio:1;object-fit:cover;
+  border-radius:4%;box-shadow:0 8px 20px #1a090780,0 1px 3px #17080499;
+  outline:1px solid #fff3;outline-offset:-1px;touch-action:none;-webkit-touch-callout:none
+}
+.physical-record .wheel img[aria-selected=true]{cursor:pointer}
+.lp-caption{width:95%;pointer-events:none;z-index:1}
+.lp-caption strong,.lp-caption small{display:block;line-height:1.35}
+.lp-caption strong{font-size:clamp(15px,2.35dvh,22px);text-wrap:balance}
+.lp-caption small{color:#ffebd2;font-size:clamp(12px,1.8dvh,16px);margin-top:4px}
+.lp-controls{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:1.4dvh;pointer-events:auto}
+html body #room #feature-panel.physical-record .lp-controls button{
+  width:44px;height:44px;min-height:0;margin:0;padding:0;background:transparent;color:inherit;
+  font:32px/1 Arial;border:0;border-radius:50%;box-shadow:none;text-shadow:0 1px 5px #251307
+}
+html body #room #feature-panel.physical-record .lp-controls button:nth-child(2){
+  background:#fff0d7;color:#381f13;font:bold 16px Arial;text-shadow:none
+}
+html body #room #feature-panel.physical-record .lp-controls button:hover{background:#875835;color:white}
+@media(max-height:540px){
+  html body #room #feature-panel.physical-record[data-page=record]:not([hidden]){padding-bottom:1dvh}
+  .lp-controls{margin:0}
+  .lp-caption small{margin:0}
+  .physical-record .wheel{height:29dvh}
+}
