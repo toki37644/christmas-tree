@@ -15,3 +15,8 @@
 ## Production verification / a306a549
 - Dedicated D1 database: noel-winter-memories (no legacy data migrated); six migrations applied in order.
 - Public HTTPS checks passed for the original snow model checksum, compressed room assets and music. Using disposable owner and guest sessions, verified invitation, public card, and owner-only gift opening. Test items and invitation removed.
+
+## Current production: original soundtrack restored
+Deployment 33183086 restored the user-approved 11-track catalogue and covers from the December 19 approved preview. The original default recording and music player code are unchanged from that preview. All 11 online track and cover URLs were checked. The separate D1 binding and the original snow asset are unchanged.
+
+The build recipe above reproduces the earlier media-safe distribution, not this restored soundtrack. To reproduce production, use the original player modules in current/christmas-room-noel/public (already tracked) and supply the exact original music files and covers from the approved local project to the Pages build. The commercial audio and covers are not included in this GitHub handoff recipe.
