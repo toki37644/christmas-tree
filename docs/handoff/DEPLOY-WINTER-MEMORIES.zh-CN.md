@@ -1,6 +1,6 @@
 # NOËL 冬日回忆｜公网部署记录
 
-- 生产入口：[noel-winter-memories.pages.dev](https://noel-winter-memories.pages.dev/)；Cloudflare Pages 部署 `d3e20a24`，2026-12-19。
+- 生产入口：[noel-winter-memories.pages.dev](https://noel-winter-memories.pages.dev/)；Cloudflare Pages 部署 `a306a549`，2026-12-19。
 - 从 [fce7d4e 的主工程](https://github.com/toki37644/christmas-tree/tree/fce7d4e2b10cd2b11e3f268364ac704e867c64ff/current/christmas-room-noel) 隔离构建，默认样式 B，首屏压缩模型分 12 段，有完整模型回退。
 - 线上按用户确认的精确 SHA-256 发布原始雪景 GLB，不把原始照片、房间数据、凭证上传到 Git。唱片使用工程自带的《雪落屋檐》《窗边微光》与新绘封面；QQ 音乐第三方录音及封面不再分发。
 - 新旧域名的房主浏览器会话不共享；新站调用同一套房间后端，不迁移或导入数据。已经发出的邀请仍用原链接。旧 Pages、Netlify 及展示墙不改。
@@ -11,3 +11,7 @@
    `node docs/handoff/build-winter-memories.mjs <新输出目录> <D1配置.json> [获准发布的雪景.glb]`
    脚本不会联网或部署。可省略雪景参数，使用工程内置雪景；传参时仅接受上面已确认的资产哈希。
 3. 复查输出的 `.release-8842/pages` 与 `wrangler.jsonc`。目录只包含公开网页、资产和用于贺卡/礼物的 Worker 入口。经用户明确同意后，再从输出的 `.release-8842` 目录发布，并对生产 URL 验证会话、邀约和跨角色权限；不能用静态发布替代 Worker。
+
+## Production verification / a306a549
+- Dedicated D1 database: noel-winter-memories (no legacy data migrated); six migrations applied in order.
+- Public HTTPS checks passed for the original snow model checksum, compressed room assets and music. Using disposable owner and guest sessions, verified invitation, public card, and owner-only gift opening. Test items and invitation removed.
