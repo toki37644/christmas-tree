@@ -1,0 +1,1 @@
+ALTER TABLE rooms ADD COLUMN owner_name TEXT NOT NULL DEFAULT '';

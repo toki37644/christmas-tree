@@ -1,0 +1,1 @@
+ALTER TABLE cards ADD COLUMN style TEXT NOT NULL DEFAULT 'card';

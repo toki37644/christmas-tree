@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <title>窗里的圣诞树</title>
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="在雪夜小屋里看树、听唱片。写张贺卡挂上枝头，邀请朋友一起过圣诞。">
+  <link rel="icon" href="data:,">
+  <link rel="preload" href="./assets/zpix.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="./scene.css">
+  <link rel="stylesheet" href="./features.css">
+  <link rel="stylesheet" href="./room-ascii.css">
+  <link rel="stylesheet" href="./handwriting/editor.css">
+  <script type="importmap">
+    {"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/addons/"}}
+  </script>
+  <link rel="modulepreload" href="./scene.js" fetchpriority="high">
+</head>
+<body>
+  <main id="room" aria-label="圣诞房间" tabindex="-1" inert>
+    <div id="view"></div>
+    <button id="snow-shot" type="button" hidden title="拍照" aria-label="拍照">
+      <svg width="22" height="20" viewBox="0 0 22 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 5h5l2-3h5l2 3h4v13H2Z"/><circle cx="11" cy="11" r="4"/><path d="M16 8h2"/></svg>拍照
+    </button>
+    <nav id="keyboard-views" aria-label="用键盘查看房间物件"></nav>
+    <button id="overview" type="button" hidden>‹　回到全景</button>
+  </main>
+  <dialog id="snow-print" aria-label="照片预览">
+    <img alt="小屋照片">
+    <form method="dialog">
+      <button>返回取景</button>
+      <label><input name="border" type="checkbox" checked autocomplete="off">边框</label>
+      <label><input name="flash" type="checkbox" checked autocomplete="off">闪光灯</label>
+      <a download>保存照片</a>
+    </form>
+  </dialog>
+  <p id="hint" role="status" hidden></p>
+  <section id="arrival" aria-label="正在进入小屋">
+    <div class="mast">NOËL <span>我的圣诞树</span></div>
+    <div class='mail' aria-hidden='true'></div>
+    <div class="load-copy"><span id="phase">01 / 04</span><h1 aria-label="Loading..."><span aria-hidden="true">Loading...</span></h1>
+      <p id="load-message" role="status">正在读取小屋</p>
+      <button hidden type="button">重新加载</button>
+      <p id="music-hint" hidden>轻点页面开启背景音乐</p>
+    </div>
+    <div class="steps" aria-hidden="true"><span>ROOM</span><span>LIGHTS</span><span>ACCESS</span><span>CARDS</span></div>
+  </section>
+  <p id="status" role="status" hidden></p>
+  <p id="announcement" class="sr-only" aria-live="polite"></p>
+  <script src="./arrival.js"></script>
+</body>
+</html>
+
+
+

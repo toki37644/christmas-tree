@@ -1,0 +1,48 @@
+#room #light-list.mood{
+  display:block;width:min(308px,calc(100vw - 28px));max-height:calc(100dvh - 158px);
+  border:1px solid #edd09855;padding:10px 16px 6px;background:#201911ed;
+  backdrop-filter:blur(14px);box-shadow:0 14px 38px #11080655;color:#fff5df
+}
+#room #light-list.mood [hidden],#room #light-list.mood[hidden]{display:none}
+.mood header,.mood .tabs,.mood label,.mood .swatches span{display:flex;align-items:center}
+.mood header{justify-content:space-between;font-size:16px;letter-spacing:.1em}
+#light-list.mood header button{font:22px system-ui;margin-right:-12px;text-align:center}
+.mood .tabs{margin-bottom:12px;border-bottom:1px solid #ffdfa02b}
+#light-list.mood :is(.tabs,.swatches) button{text-align:center;flex:1;border-radius:0;color:#cfbfab}
+#light-list.mood :is(.tabs,.swatches) button:before{display:none}
+#light-list.mood .tabs [aria-pressed=true]{box-shadow:inset 0 -2px #ffd692;color:#ffdf9b}
+.mood :is(.swatches,#zones){display:grid;grid-template-columns:1fr 1fr}
+.mood .swatches{gap:7px;margin-bottom:12px}
+#light-list.mood .swatches button{border:1px solid #ffddaa21;border-radius:7px;background:#100c0961;min-height:61px;font-size:13px;color:#f5e7cd;padding:4px}
+#light-list.mood .swatches button:hover{background:#fff1}
+#light-list.mood .swatches [aria-pressed=true]{border-color:#edbd70;background:#955d283d;color:#ffe2a6}
+.mood .swatches span{justify-content:center;gap:10px;height:19px;margin-bottom:4px}
+.mood i{width:5px;height:5px;border-radius:50%;background:var(--bulb);box-shadow:0 0 8px 2px var(--bulb)}
+.mood label{gap:12px;font-size:13px;height:35px}
+.mood input{flex:1;min-width:0;accent-color:#ffd28b;cursor:pointer;touch-action:none}
+.mood output{width:38px;text-align:right;color:#ffdb9b}
+#light-list.mood .reset{width:100%;text-align:center;color:#d9cbb8;font-size:12px}
+#light-list.mood #zones button{font-size:13px;padding-inline:8px}
+@media(prefers-reduced-motion:no-preference){
+ .mood i{animation:bulb calc(2.6s / var(--rate)) ease-in-out infinite alternate;animation-play-state:var(--running);animation-delay:calc(var(--n)*-.61s)}
+ .mood [data-mode="1"] i{animation-duration:calc(1.25s / var(--rate))}
+ .mood [data-mode="2"] i{animation-timing-function:steps(2);animation-duration:calc(1.6s / var(--rate))}
+ .mood [data-mode="4"] i{animation-duration:calc(.47s / var(--rate))}
+ .mood [data-mode="5"] i{animation-duration:calc(.94s / var(--rate))}
+ @keyframes bulb{from{opacity:.45}to{opacity:1}}
+}
+@media(max-width:600px){
+ #room #light-list.mood{width:min(360px,calc(100vw - 26px));padding:4px 12px;max-height:47dvh}
+ .mood .swatches{grid-template-columns:repeat(3,1fr);gap:5px;margin-bottom:5px}
+ .mood .tabs{margin-bottom:6px;padding-right:36px}
+ #light-list.mood header{display:block;font-size:0}
+ #light-list.mood header button{position:absolute;right:14px;top:4px}
+ .mood #presets{display:grid;grid-template-columns:1fr 1fr;column-gap:12px}
+ .mood #presets :is(.swatches,.reset){grid-column:1/-1}
+ .mood #presets label{gap:5px;font-size:12px}
+ .mood #presets output{width:32px}
+ .mood #presets input{width:50px}
+ #light-list.mood .swatches button{font-size:12px;min-height:50px}
+ #light-list.mood button{min-height:36px}
+ .mood label{height:31px}
+}
