@@ -397,11 +397,11 @@ html body #room-player{left:var(--dock-x);max-width:calc(100vw - 198px - 2 * var
 #view-tools #snow-shot svg{margin:0}
 #room #view-tools button:not(#light-list button):is(:hover,[aria-pressed=true]){color:#ffda92}
 #room #view-tools[hidden],#room #view-tools button:not(#light-list button)[hidden],#room #directions[hidden],#room #light-list[hidden],
-#room:has(#feature-panel:not([hidden])) #view-tools,
+#room:not([data-view=tv],[data-view=record]):has(#feature-panel:not([hidden])) #view-tools,
 #room:is([data-view=hang],[data-view=placing],[data-view=desk],.moving) ~ #room-player,
 #room[inert] ~ #room-player{display:none}
 @media(max-width:760px){
-  #room:has(#feature-panel:not([hidden])) :is(#light-controls,#view-tools),#room:has(#feature-panel:not([hidden])) ~ #room-player{display:none}
+  #room:has(#feature-panel:not([hidden])) #light-controls,#room:not([data-view=tv],[data-view=record]):has(#feature-panel:not([hidden])) #view-tools,#room:has(#feature-panel:not([hidden])) ~ #room-player{display:none}
   html body #room[data-view=overview] ~ #hint{bottom:calc(var(--dock-y) + 62px)}
 }
 @media(max-width:350px){:root{--dock-x:6px}#room #view-tools button:not(#light-list button){width:36px;min-width:36px}}
@@ -466,7 +466,7 @@ html body #room #directions button:first-child{min-width:0}
 
 #choose-track:not([hidden]){
   position:absolute;z-index:6;right:max(var(--dock-x),env(safe-area-inset-right));bottom:var(--dock-y);
-  display:flex;align-items:center;justify-content:center;gap:10px;min-width:96px;min-height:44px;
+  display:flex;align-items:center;justify-content:center;gap:10px;min-width:96px;min-height:var(--record-track-height,44px);
   padding:0 16px;background:#191a19ef;border:1px solid #ffdb9180;border-radius:4px;
   color:#fff4dc;cursor:pointer;font:15px var(--type);letter-spacing:.08em
 }
@@ -483,3 +483,21 @@ html body #room #directions button:first-child{min-width:0}
 #light-list .light-group summary{cursor:pointer;line-height:44px;color:#ffdc8d;font-size:14px;padding-inline:6px}
 #light-list .light-group summary span{float:right;font-size:13px;color:#e4ceb1}
 #light-list .light-group button{min-height:42px}
+
+/* Keep the shared shutter reachable in both media views, even over their controls. */
+html body #room:is([data-view=tv],[data-view=record]) #view-tools:not([hidden]){
+  display:flex;z-index:30;
+}
+html body #room:is([data-view=record],[data-view=tv]:has(#feature-panel:not([hidden]))) #view-tools > :not(#snow-shot){display:none}
+html body #room:is([data-view=tv],[data-view=record]) #view-tools #snow-shot{
+  pointer-events:auto;top:auto;background:#1c140fbb;
+}
+
+/* Stack the record shutter over the track control; hide it during selection. */
+#room[data-view=record]{--record-track-height:44px}
+html body #room[data-view=record] #view-tools:not([hidden]){
+  bottom:calc(var(--dock-y) + var(--record-track-height) + 12px);
+}
+html body #room[data-view=record]:has(#feature-panel[data-page=record]:not([hidden])) #view-tools:not([hidden]){
+  display:none;
+}

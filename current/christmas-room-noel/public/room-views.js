@@ -1,6 +1,6 @@
 import * as T from "three";
 
-export const labels = { window: "看雪景", writing: "书桌", hearth: "壁炉", tree: "圣诞树", gifts: "礼盒", desk: "贺卡", tv: "电视", record: "唱片机" };
+export const labels = { window: "看雪景", writing: "圣诞邮局", hearth: "壁炉", tree: "圣诞树", gifts: "礼盒", desk: "贺卡", tv: "电视", record: "唱片机" };
 export const vector = (xyz) => new T.Vector3(...xyz);
 export const SWITCH_MS = 640;
 

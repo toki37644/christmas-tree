@@ -37,6 +37,28 @@ export async function loadIntegrated(loader){
   const {scene}=await bounded(loader.parseAsync(payload,new URL('./assets/',location.href).href),35000,'模型解码超时，请重试。');
   payload=null;
   scene.name=variant;
+  // Seat the existing desk holly on the wood (the imported cluster floats ~4 cm).
+  scene.updateMatrixWorld(true);
+  const desktop=scene.getObjectByName('DeskTop')??scene.getObjectByProperty('name','Desk.Top');
+  if(desktop){
+    const table=new T.Box3().setFromObject(desktop,true);
+    const holly=[], bounds=new T.Box3();
+    scene.traverse(o=>{
+      if(!o.isMesh||!/^V2 \| (cluster of holly berries|fine holly vein|individual holly leaf)/.test(o.userData.name??o.name))return;
+      const box=new T.Box3().setFromObject(o,true),p=box.getCenter(new T.Vector3());
+      if(p.x>.75&&p.x<.96&&p.y>.78&&p.y<.87&&p.z>-2.18&&p.z<-1.97){
+        holly.push(o);bounds.union(box);
+      }
+    });
+    if(holly.length){
+      const lift=table.max.y+.0005-bounds.min.y;
+      holly.forEach(o=>{
+        const p=o.getWorldPosition(new T.Vector3());
+        p.y+=lift;p.z+=.025;
+        o.position.copy(o.parent.worldToLocal(p));
+      });
+    }
+  }
   let exteriorDepth=null;
   if(!q.has('nobackdrop')&&snowURL){
     try {

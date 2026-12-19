@@ -64,7 +64,7 @@ export async function mount(scene){
   room.append(layer,panel,guide,glint,confirmCard);document.body.append(toast);
   const workbench=el('div',null,{id:'desk-actions',hidden:true});
   const makeGift=button('准备礼物',()=>ui.go('packing'));
-  const write=button('写祝福',()=>ui.go('desk'));
+  const write=button('写贺卡',()=>ui.go('desk'));
   workbench.append(makeGift,write);
   const chooseTrack=button('选曲',()=>{
     if(scene.current()!=='record'||scene.moving())return;

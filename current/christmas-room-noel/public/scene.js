@@ -406,7 +406,7 @@ async function start() {
 
   const directions=document.createElement('nav');
   directions.id='directions';directions.setAttribute('aria-label','走近物件');room.append(directions);
-  const stops={overview:'我的圣诞树',tree:'祝福',gifts:'礼物',writing:'书桌',tv:'回忆'};
+  const stops={overview:'我的圣诞树',writing:'圣诞邮局',tree:'祝福',gifts:'礼物',tv:'回忆'};
   for(const [role,title] of Object.entries(stops)){
     const b=document.createElement('button');
     b.type='button';b.textContent=title;b.dataset.view=role;
@@ -443,25 +443,25 @@ async function start() {
   const restoreInterface=mountInterfaceToggle(room,hideButton);
   function setIdentity({role,ownerName}){
     const visitor=role==='visitor';
-    const [home,tree,gifts,desk]=directions.children;
+    const [home,,tree,gifts]=directions.children;
     const title=ownerName?ownerName+'的圣诞树':visitor?'TA 的圣诞树':'我的圣诞树';
     home.querySelector('span').textContent=title;
     home.title=title;
     room.dataset.role=role;
-    tree.textContent=visitor?'写祝福':'祝福';
-    gifts.textContent=visitor?'送礼物':'礼物';
-    tree.dataset.target=visitor?'desk':'tree';
-    gifts.dataset.target=visitor?'packing':'gifts';
-    desk.hidden=visitor;
+    tree.textContent='祝福';
+    gifts.textContent='礼物';
+    tree.dataset.target='tree';
+    gifts.dataset.target='gifts';
+
     syncMenu(!transition);
   }
   function syncMenu(ready){
-    tools.hidden=!ready||['hang','placing','packing','desk','record'].includes(current);
+    tools.hidden=!ready||['hang','placing','packing','desk'].includes(current);
     directions.hidden=['hang','placing'].includes(current);
     directions.inert=!ready;
     for(const b of directions.children){
       if(b.dataset.view==='overview')b.setAttribute('aria-label',b.title+(current==='overview'&&room.dataset.role==='owner'?'，修改屋主名字':'，回到全景'));
-      if((b.dataset.target||b.dataset.view)===current)b.setAttribute('aria-current','page');
+      if((b.dataset.target||b.dataset.view)===current || b.dataset.view==='writing'&&['desk','packing'].includes(current))b.setAttribute('aria-current','page');
       else b.removeAttribute('aria-current');
     }
   }

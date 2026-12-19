@@ -7,7 +7,7 @@ function withPaper(frame){
   ctx.fillStyle='#fffefa';
   ctx.fillRect(0,0,paper.width,paper.height);
   ctx.drawImage(frame,edge,edge);
-  const logo=document.querySelector('#directions [data-view="overview"]').textContent.trim();
+  const logo='NOËL';
   const size=Math.round(edge*1.08);
   ctx.font=size+'px Zpix, monospace';
   ctx.letterSpacing=Math.round(size*.09)+'px';

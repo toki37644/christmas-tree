@@ -55,7 +55,7 @@ function pack(ui,panel){
   select.append(wraps,el('p',matchMedia('(pointer:coarse)').matches?'拖动旋转 · 双指缩放':'拖动旋转 · 滚轮缩放'));
   const steps=el('div',null,{className:'gift-steps'});
   steps.append(button('返回全景',()=>ui.go('overview')),forward);
-  select.append(steps,button('查看树下的礼物',()=>ui.go('gifts')));
+  select.append(steps);
   const types=choices('type',[['text','写一段话'],['image','送一张照片']]);
   const message=field(panel,'礼物文字','textarea',d.message);
   message.placeholder='有些话，只想告诉你……';
