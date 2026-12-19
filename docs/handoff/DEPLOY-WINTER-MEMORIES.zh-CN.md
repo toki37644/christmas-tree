@@ -22,3 +22,5 @@ Deployment 33183086 restored the user-approved 11-track catalogue and covers fro
 The build recipe above reproduces the earlier media-safe distribution, not this restored soundtrack. To reproduce production, use the original player modules in current/christmas-room-noel/public (already tracked) and supply the exact original music files and covers from the approved local project to the Pages build. The commercial audio and covers are not included in this GitHub handoff recipe.
 
 Deployment 3bca8c64 then removed Mele Kalikimaka at the owner's request, leaving 10 records and the same default track. The active handoff catalogue reflects that one removal.
+
+Deployment 2d5c0abd sets Kavin Hoo's We Wish You A Merry Christmas (track file 6) as the default room music. The loading intro, playlist order, and other tracks are unchanged.

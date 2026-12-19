@@ -1,6 +1,6 @@
 import {records} from './record-catalog.js';
 import {mountMusic} from './music-controls.js';
-export const defaultTrack=1; // David Huntsinger — Angels We Have Heard On High (2.mp3)
+export const defaultTrack=records.findIndex(record=>record.file===6); // Kavin Hoo, We Wish You A Merry Christmas
 let volume=.35;
 const players=new Map();
 let active=null, generation=0, frame=0;
