@@ -6,7 +6,6 @@ export const records=[
   {"file": 2, "position": 3, "title": "Angels We Have Heard On High", "artist": "David Huntsinger", "mid": "002YKw530rkABW"},
   {"file": 3, "position": 17, "title": "White Christmas", "artist": "Huyền Trang", "mid": "003wRDGl2fmAZU"},
   {"file": 4, "position": 2, "title": "聖誕結", "artist": "Jesse T", "mid": "001AGGUB1XseQx"},
-  {"file": 5, "position": 16, "title": "Mele Kalikimaka", "artist": "名渡山遼", "mid": "000aqwSe009qRY"},
   {"file": 6, "position": 10, "title": "We Wish You A Merry Christmas", "artist": "Kavin Hoo", "mid": "0033aJ1m1CGLpU"},
   {"file": 7, "position": 14, "title": "Feliz Navidad", "artist": "Kazuki, naoto", "mid": "000uTigz3rphak"},
   {"file": 9, "position": 6, "title": "Last Christmas (钢琴版)", "artist": "LokLok Piano", "mid": "000aSlCI0nieAc"},
