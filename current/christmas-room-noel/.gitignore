@@ -1,0 +1,15 @@
+.preview.local/
+.release-8842/
+.release-netlify/
+.netlify/
+.wrangler/
+node_modules/
+dist/
+.env*
+.dev.vars*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.db
+*.pem
+*.key
