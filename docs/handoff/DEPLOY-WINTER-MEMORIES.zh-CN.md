@@ -24,3 +24,5 @@ The build recipe above reproduces the earlier media-safe distribution, not this 
 Deployment 3bca8c64 then removed Mele Kalikimaka at the owner's request, leaving 10 records and the same default track. The active handoff catalogue reflects that one removal.
 
 Deployment 2d5c0abd sets Kavin Hoo's We Wish You A Merry Christmas (track file 6) as the default room music. The loading intro, playlist order, and other tracks are unchanged.
+
+Deployment 9ad68a21 changes the postcard reader camera to export only the current card face. The cover uses the original card art; the back PNG includes the note and signature. Browser fixtures verified both exports, return to the same card, and unmodified room photo behavior.

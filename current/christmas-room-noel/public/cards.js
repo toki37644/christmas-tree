@@ -1,5 +1,6 @@
 import {api,el,button,field} from './api.js';
 import {printCard,styles} from './pixel-postcard.js';
+import {printCardPhoto} from './snow-photo.js';
 
 export function cards(ui,panel){
   let style=ui.draft?.style??'card',viewer;
@@ -122,6 +123,50 @@ export async function commitCard(ui){
   }finally{ui.saving=false;}
 }
 
+
+function postcardPhoto(front,back,note){
+  if(!back)return front;
+  const stock=back.querySelector('canvas');
+  const out=document.createElement('canvas');
+  const scale=Math.max(1,Math.ceil(1000/stock.width));
+  out.width=stock.width*scale;out.height=stock.height*scale;
+  const ctx=out.getContext('2d');
+  ctx.drawImage(stock,0,0,out.width,out.height);
+  const left=out.width*.10,width=out.width*.80,top=out.height*.21,bottom=out.height*.86;
+  const type=getComputedStyle(note).fontFamily;
+  const segmenter=new Intl.Segmenter(undefined,{granularity:'word'});
+  function wrap(text){
+    return text.split(/\r?\n/).flatMap(paragraph=>{
+      let line='',lines=[];
+      for(const {segment} of segmenter.segment(paragraph)){
+        if(ctx.measureText(line+segment).width<=width){line+=segment;continue;}
+        if(line.trim())lines.push(line.trimEnd());
+        line='';
+        for(const char of segment.trimStart()){
+          if(line&&ctx.measureText(line+char).width>width){lines.push(line);line='';}
+          line+=char;
+        }
+      }
+      return [...lines,line.trimEnd()];
+    });
+  }
+  let size=Math.round(out.width*.046),message,signature,step;
+  for(;;){
+    ctx.font=size+'px '+type;
+    message=wrap(note.querySelector('p').textContent);
+    signature=wrap(note.querySelector('footer').textContent);
+    step=size*1.65;
+    if(top+(message.length+signature.length+1)*step<=bottom||size<=8)break;
+    size--;
+  }
+  ctx.textBaseline='top';
+  ctx.fillStyle='#253e33';
+  message.forEach((line,i)=>ctx.fillText(line,left,top+i*step));
+  ctx.textAlign='right';ctx.fillStyle='#942533';
+  signature.forEach((line,i)=>ctx.fillText(line,left+width,top+(message.length+1+i)*step));
+  return out;
+}
+
 export function showPostcard(dialog,card,source){
   dialog.classList.add('post-reader');
   dialog.setAttribute('aria-label',card.name+' 的贺卡');
@@ -133,6 +178,21 @@ export function showPostcard(dialog,card,source){
   back.append(printCard(true,card.style),note);
   back.inert=true;
   const controls=el('div',null,{className:'post-actions'});
+  const camera=dialog.querySelector('.dialog-camera');
+  if(camera){
+    camera.setAttribute('aria-label','拍贺卡');
+    camera.onclick=async event=>{
+      event.stopPropagation();
+      if(camera.disabled)return;
+      camera.disabled=true;
+      try{
+        const reading=paper.classList.contains('reading');
+        if(reading)await document.fonts.ready;
+        await printCardPhoto(postcardPhoto(front,reading?back:null,note));
+      }catch(error){window.v1UI?.notice(error.message);}
+      finally{camera.disabled=false;}
+    };
+  }
   let yaw=0,pitch=0,zoom=1,x=0,y=0,moved=false,scrollNote=false;
   const pointers=new Map();
   const clamp=(n,limit)=>Math.max(-limit,Math.min(limit,n));

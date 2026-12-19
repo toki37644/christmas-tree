@@ -19,15 +19,44 @@ function withPaper(frame){
   return paper;
 }
 
+let cardPrinter;
+export async function printCardPhoto(frame){
+  if(!cardPrinter)throw Error('照片预览未就绪，请稍后重试。');
+  return cardPrinter(frame);
+}
+
 export function installCamera(canvas,expose,restore){
   const shutter=document.querySelector('#snow-shot');
   const dialog=document.querySelector('#snow-print');
   const image=dialog.querySelector('img'),save=dialog.querySelector('a');
   const border=dialog.querySelector('[name="border"]');
   const flash=dialog.querySelector('[name="flash"]');
-  let urls=[];
+  const labels=[border.closest('label'),flash.closest('label')];
+  let urls=[],cardMode=false;
+  function mode(card){
+    cardMode=card;
+    for(const label of labels){label.hidden=card;label.style.display=card?'none':'';}
+    image.alt=card?'贺卡照片':'小屋照片';
+  }
+  cardPrinter=async frame=>{
+    if(dialog.open)return;
+    try{
+      const blob=await new Promise(resolve=>frame.toBlob(resolve,'image/png'));
+      if(!blob)throw Error('PNG encoding failed');
+      mode(true);
+      urls=[URL.createObjectURL(blob)];
+      save.download='Noel-card-'+Date.now()+'.png';
+      selectPrint();
+      await image.decode();
+      if(!dialog.open)dialog.showModal();
+    }catch(error){
+      release();
+      console.error(error);
+      throw Error('贺卡照片未能生成，请再拍一次。');
+    }
+  };
   function selectPrint(){
-    image.src=save.href=urls[(flash.checked?2:0)+(border.checked?1:0)];
+    image.src=save.href=urls[cardMode?0:(flash.checked?2:0)+(border.checked?1:0)];
   }
   border.onchange=flash.onchange=selectPrint;
   function release(){
@@ -35,9 +64,11 @@ export function installCamera(canvas,expose,restore){
     urls=[];
     image.removeAttribute('src');
     save.removeAttribute('href');
+    mode(false);
   }
   dialog.addEventListener('close',release);
   shutter.onclick=async()=>{
+    if(dialog.open)return;
     shutter.disabled=true;
     try{
       // Snapshot before the next animation frame clears the WebGL buffer.
